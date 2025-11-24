@@ -1,0 +1,58 @@
+🛑 КОМАНДЫ ДЛЯ ВЫКЛЮЧЕНИЯ СЕГОДНЯ
+cmd
+# Останавливаем ВСЕ контейнеры
+docker-compose down
+
+# Проверяем что ничего не работает
+docker ps
+
+# Должно быть пусто - никаких контейнеров
+
+# Останавливаем Ollama (если запущен)
+ollama stop
+🚀 КОМАНДЫ ДЛЯ ЗАПУСКА ЗАВТРА
+cmd
+# Запускаем Ollama
+ollama serve
+
+# Переходим в папку проекта
+cd C:\giga_agent_work
+
+# Запускаем GigaAgent
+docker-compose up -d
+
+# Проверяем что всё запустилось
+docker ps
+📋 ПОЛНЫЙ ЧЕК-ЛИСТ НА ЗАВТРА:
+1. Запуск Ollama:
+cmd
+ollama serve
+2. Запуск GigaAgent:
+cmd
+cd C:\giga_agent_work
+docker-compose up -d
+3. Проверка:
+cmd
+docker ps
+curl http://localhost:8001/health
+4. Открытие в браузере:
+text
+http://localhost:8001/
+💡 ЕСЛИ ЧТО-ТО НЕ РАБОТАЕТ:
+Проверка Ollama:
+cmd
+ollama list
+curl http://localhost:11434/api/tags
+Пересборка если нужно:
+cmd
+docker-compose down
+docker-compose up -d --build
+🎯 КРАТКАЯ ИНСТРУКЦИЯ:
+Завтра: ollama serve → cd C:\giga_agent_work → docker-compose up -d
+
+Браузер: http://localhost:8001/
+
+Проверка: docker ps (должны быть 3 контейнера)
+
+Всё готово к выключению! Отличная работа сегодня! 🎉😊
+
